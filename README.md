@@ -24,6 +24,7 @@ This profile showcases selected work. Each repository presents project details a
 | [网站托管控制面板 · Web Hosting Control Panel](../web-hosting-control-panel) | Multi-user hosting panel: sites, domains, databases, SSL, and billing |
 | [云服务器控制台 · Cloud Server Console](../cloud-server-console) | Cloud console with service catalogue, ordering, and admin approval flow |
 | [PDF 编辑工具 · PDF Editor Web Tool](../pdf-editor-web-tool) | Browser-based PDF editing: text, drawing, highlights, and page management |
+| [AI 电视新闻频道 · AI TV News Channel](../ai-tv-news-channel) | Automated 24/7 AI news channel: AI newsroom, AI anchor, broadcast graphics, and automated playout |
 
 每个仓库内有界面截图与完整功能说明。Each repository includes UI screenshots and a full feature breakdown.
 
