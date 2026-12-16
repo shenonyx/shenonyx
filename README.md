@@ -56,7 +56,7 @@ This profile showcases selected work. Each repository presents project details a
 所有作品保留全部权利。完整源代码、部署与定制开发可通过商业授权购买。  
 All rights reserved. Full source code, deployment, and custom development are available under a commercial license.
 
-📩 联系方式 Contact: **GitHub profile — open an issue on any repository**
+📩 联系方式 Contact: **postmaster@nimbuscloudconsole.xyz**
 
 > 未经书面授权，禁止复制、使用、转售或再分发本页面及各仓库中的任何内容。  
 > No copying, use, resale, or redistribution of any content here without written permission.
